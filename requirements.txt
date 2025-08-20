@@ -1,0 +1,9 @@
+httpx
+mem0ai
+aiosmtplib
+python-dotenv
+duckduckgo-search
+langchain-community
+livekit-agents==1.2.6
+livekit-plugins-google==1.2.6
+livekit-plugins-noise-cancellation>=0.2.5,<0.3.0
