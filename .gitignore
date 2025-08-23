@@ -3,11 +3,12 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environment
+# Virtual environments
 venv/
 ENV/
 env/
 .venv/
+yassu/
 
 # dotenv environment variables file (sensitive info)
 .env
@@ -42,3 +43,7 @@ eggs/
 
 # pytest cache
 .pytest_cache/
+
+# Sensitive files
+client_secret_*.json
+credentials.json
